@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್ - ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಪ್ರವಾಸ ತಾಣಗಳಿಗೆ ಪ್ರೀಮಿಯಂ ಕುಟುಂಬ, ಹನಿಮೂನ್, ಸಾಹಸ ಮತ್ತು ದೇವಾಲಯ ಪ್ರವಾಸ ಪ್ಯಾಕೇಜುಗಳು.">
+  <meta name="keywords" content="ಕರ್ನಾಟಕ ಪ್ರವಾಸ, Mysuru tour, Coorg package, Hampi travel, Kannada travel agency">
+  <meta name="author" content="ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್">
+  <title>ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್ | ಪ್ರೀಮಿಯಂ ಪ್ರವಾಸ ಅನುಭವಗಳು</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Kannada&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-live="polite">
+    <div class="loader-mark">ಕ</div>
+    <p>ಅದ್ಭುತ ಪ್ರವಾಸ ಸಿದ್ಧವಾಗುತ್ತಿದೆ...</p>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="ಮುಖ್ಯ ನ್ಯಾವಿಗೇಶನ್">
+      <a class="brand" href="#home" aria-label="ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್ ಮುಖಪುಟ">
+        <span class="brand-mark">ಕ</span>
+        <span>
+          <strong>ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್</strong>
+          <small>ಪ್ರೀಮಿಯಂ ಪ್ರವಾಸ ಸೇವೆ</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle icon-button" id="navToggle" aria-label="ಮೆನು ತೆರೆಯಿರಿ" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="navPanel">
+        <ul class="nav-links">
+          <li><a href="#home">ಮುಖಪುಟ</a></li>
+          <li><a href="#about">ನಮ್ಮ ಬಗ್ಗೆ</a></li>
+          <li><a href="#packages">ಪ್ರವಾಸ ಪ್ಯಾಕೇಜುಗಳು</a></li>
+          <li><a href="#destinations">ವಿಶೇಷ ತಾಣಗಳು</a></li>
+          <li><a href="#services">ಸೇವೆಗಳು</a></li>
+          <li><a href="#reviews">ಗ್ರಾಹಕರ ಅಭಿಪ್ರಾಯ</a></li>
+          <li><a href="#gallery">ಗ್ಯಾಲರಿ</a></li>
+          <li><a href="#contact">ಸಂಪರ್ಕ</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="ಬಣ್ಣದ ಥೀಮ್ ಬದಲಿಸಿ">
+          <span class="theme-icon">☾</span>
+          <span>ಥೀಮ್</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="ಕರ್ನಾಟಕ ಪ್ರವಾಸ ಪರಿಚಯ">
+      <div class="hero-bg active" style="background-image:url('https://images.unsplash.com/photo-1600112356915-089abb8fc71a?auto=format&fit=crop&w=1800&q=85')"></div>
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1800&q=85')"></div>
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&fit=crop&w=1800&q=85')"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">ಕರ್ನಾಟಕದ ಆಯ್ದ ಪ್ರವಾಸ ಅನುಭವಗಳು</p>
+          <h1><span id="typingText">ಕರ್ನಾಟಕದ ಸೌಂದರ್ಯವನ್ನು ಅನ್ವೇಷಿಸಿ</span></h1>
+          <p class="hero-subtitle">ಸಂಸ್ಕೃತಿ, ಪ್ರಕೃತಿ, ಕಡಲತೀರ ಮತ್ತು ರಾಜವೈಭವವನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ರೂಪಿಸಿದ ಪ್ರೀಮಿಯಂ ಪ್ರವಾಸ ಯೋಜನೆಯೊಂದಿಗೆ ಅನುಭವಿಸಿ.</p>
+          <div class="hero-proof" aria-label="ಪ್ರಮುಖ ಅಂಶಗಳು">
+            <span>ಖಾಸಗಿ ವಾಹನ</span>
+            <span>ಆಯ್ದ ರಿಸಾರ್ಟ್‌ಗಳು</span>
+            <span>ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶಕರು</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#packages" data-ripple>ಈಗ ಬುಕ್ ಮಾಡಿ</a>
+            <a class="btn btn-glass" href="#about" data-ripple>ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="ತ್ವರಿತ ಹುಡುಕಾಟ">
+          <img class="hero-card-image" src="https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&fit=crop&w=780&q=85" alt="ಮೈಸೂರು ಅರಮನೆ ಪ್ರವಾಸ" loading="lazy">
+          <div class="hero-card-head">
+            <span>ಈ ವಾರದ ಹೆಚ್ಚು ಬುಕ್ ಆದ ಪ್ರವಾಸ</span>
+            <strong id="liveBookingCount">128</strong>
+          </div>
+          <div class="hero-route">
+            <strong>ಮೈಸೂರು · ಕೊಡಗು · ಚಿಕ್ಕಮಗಳೂರು</strong>
+            <span>4 ದಿನ / 3 ರಾತ್ರಿ</span>
+          </div>
+          <form class="search-form" id="searchForm">
+            <label>
+              <span>ಗಮ್ಯಸ್ಥಾನ</span>
+              <select name="destination" required>
+                <option value="">ತಾಣ ಆಯ್ಕೆ ಮಾಡಿ</option>
+                <option>ಮೈಸೂರು</option>
+                <option>ಕೊಡಗು</option>
+                <option>ಹಂಪಿ</option>
+                <option>ಚಿಕ್ಕಮಗಳೂರು</option>
+                <option>ಗೋಕರ್ಣ</option>
+              </select>
+            </label>
+            <label>
+              <span>ಪ್ರಯಾಣ ದಿನಾಂಕ</span>
+              <input type="date" name="date" required>
+            </label>
+            <label>
+              <span>ಪ್ರಯಾಣಿಕರ ಸಂಖ್ಯೆ</span>
+              <input type="number" name="guests" min="1" max="30" value="2" required>
+            </label>
+            <button class="btn btn-accent full" type="submit" data-ripple>ಹುಡುಕಿ</button>
+          </form>
+        </aside>
+      </div>
+
+      <div class="hero-mini-gallery" aria-label="ಪ್ರವಾಸ ದೃಶ್ಯಗಳು">
+        <img src="https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&fit=crop&w=400&q=80" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1600112356915-089abb8fc71a?auto=format&fit=crop&w=400&q=80" alt="" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=400&q=80" alt="" loading="lazy">
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="ಮುಂದಿನ ವಿಭಾಗಕ್ಕೆ ಹೋಗಿ">
+        <span></span>
+      </a>
+      <svg class="hero-wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,80 C180,140 360,30 540,80 C720,130 900,110 1080,55 C1260,0 1350,45 1440,70 L1440,140 L0,140 Z"></path>
+      </svg>
+    </section>
+
+    <section class="trust-strip" aria-label="ವಿಶ್ವಾಸಾರ್ಹ ಪಾಲುದಾರರು">
+      <div class="container trust-grid">
+        <span>ಪ್ರಮಾಣಿತ ಮಾರ್ಗದರ್ಶಕರು</span>
+        <span>ISO ಗುಣಮಟ್ಟ ಸೇವೆ</span>
+        <span>ಸುರಕ್ಷಿತ ಪಾವತಿ</span>
+        <span>24x7 ಸಹಾಯ</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container split-layout">
+        <div class="about-media reveal">
+          <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1000&q=85" alt="ಕರ್ನಾಟಕ ಪ್ರವಾಸ ದೃಶ್ಯ" loading="lazy">
+          <div class="experience-badge">
+            <strong>15+</strong>
+            <span>ವರ್ಷಗಳ ಅನುಭವ</span>
+          </div>
+        </div>
+        <div class="section-copy reveal">
+          <p class="eyebrow">ನಮ್ಮ ಬಗ್ಗೆ</p>
+          <h2>ನಿಮ್ಮ ಕನಸಿನ ಪ್ರವಾಸಕ್ಕೆ ನಮ್ಮೊಂದಿಗೇ ಪ್ರಯಾಣ ಆರಂಭಿಸಿ.</h2>
+          <p>ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್ ಪ್ರತಿ ಪ್ರಯಾಣವನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ರೂಪಿಸುವ ಪ್ರೀಮಿಯಂ ಪ್ರವಾಸ ಸಂಸ್ಥೆ. ಆರಾಮದಾಯಕ ವಾಹನಗಳು, ಪರಿಣತ ಮಾರ್ಗದರ್ಶಕರು, ಆಯ್ದ ವಸತಿ ಮತ್ತು ಪಾರದರ್ಶಕ ಬೆಲೆಗಳ ಮೂಲಕ ಕರ್ನಾಟಕದ ಸಂಸ್ಕೃತಿ, ಪ್ರಕೃತಿ ಮತ್ತು ಪರಂಪರೆಯನ್ನು ಅತ್ಯುತ್ತಮವಾಗಿ ಅನುಭವಿಸಲು ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.</p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong data-counter="10000">0</strong>
+              <span>ಸಂತೃಪ್ತ ಗ್ರಾಹಕರು</span>
+            </div>
+            <div class="stat-card">
+              <strong data-counter="500">0</strong>
+              <span>ಪ್ರವಾಸಗಳು</span>
+            </div>
+            <div class="stat-card">
+              <strong data-counter="15">0</strong>
+              <span>ವರ್ಷಗಳ ಅನುಭವ</span>
+            </div>
+            <div class="stat-card">
+              <strong data-counter="50">0</strong>
+              <span>ತಜ್ಞ ಮಾರ್ಗದರ್ಶಕರು</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section destinations" id="destinations">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ವಿಶೇಷ ತಾಣಗಳು</p>
+          <h2>ಜನಪ್ರಿಯ ಕರ್ನಾಟಕ ಪ್ರವಾಸಗಳು</h2>
+          <p>ಪ್ರಕೃತಿ, ಅರಮನೆ, ದೇವಾಲಯ, ಕಡಲತೀರ ಮತ್ತು ಪರಂಪರೆ ಒಂದೇ ರಾಜ್ಯದಲ್ಲಿ.</p>
+        </div>
+
+        <div class="destination-grid">
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&fit=crop&w=900&q=85" alt="ಮೈಸೂರು ಅರಮನೆ" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಮೈಸೂರು</h3>
+              <p>ಅರಮನೆ, ಬೆಳಕು, ಸಂಸ್ಕೃತಿ ಮತ್ತು ರಾಜಮರ್ಯಾದೆಯ ಅದ್ಭುತ ಅನುಭವ.</p>
+              <div class="card-meta">
+                <strong>₹6,499</strong>
+                <button class="btn-small book-trigger" data-package="ಮೈಸೂರು ರಾಜವೈಭವ ಪ್ರವಾಸ" data-price="₹6,499">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1567254100185-297fdb142cd1?auto=format&fit=crop&w=900&q=85" alt="ಕೊಡಗು ಬೆಟ್ಟಗಳು" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಕೊಡಗು</h3>
+              <p>ಕಾಫಿ ತೋಟಗಳು, ಮಂಜು, ಜಲಪಾತಗಳು ಮತ್ತು ಶಾಂತ ರಿಸಾರ್ಟ್ ದಿನಗಳು.</p>
+              <div class="card-meta">
+                <strong>₹8,999</strong>
+                <button class="btn-small book-trigger" data-package="ಕೊಡಗು ಮಂಜಿನ ರಜೆ" data-price="₹8,999">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=900&q=85" alt="ಹಂಪಿ ಕಲ್ಲಿನ ರಥ" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಹಂಪಿ</h3>
+              <p>ವಿಜಯನಗರ ವೈಭವ, ಕಲ್ಲಿನ ಕಲೆ ಮತ್ತು ಸೂರ್ಯಾಸ್ತದ ಅಪರೂಪದ ದೃಶ್ಯಗಳು.</p>
+              <div class="card-meta">
+                <strong>₹7,499</strong>
+                <button class="btn-small book-trigger" data-package="ಹಂಪಿ ಪರಂಪರೆ ಪ್ರವಾಸ" data-price="₹7,499">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=900&q=85" alt="ಚಿಕ್ಕಮಗಳೂರು ಬೆಟ್ಟಗಳು" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಚಿಕ್ಕಮಗಳೂರು</h3>
+              <p>ಮಲೆನಾಡಿನ ಹಸಿರು, ಟ್ರೆಕ್ಕಿಂಗ್ ಹಾದಿಗಳು ಮತ್ತು ಕಾಫಿ ಸುವಾಸನೆ.</p>
+              <div class="card-meta">
+                <strong>₹7,999</strong>
+                <button class="btn-small book-trigger" data-package="ಚಿಕ್ಕಮಗಳೂರು ಕಾಫಿ ಟ್ರೇಲ್" data-price="₹7,999">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1560179406-1c6c60e0dc76?auto=format&fit=crop&w=900&q=85" alt="ಗೋಕರ್ಣ ಕಡಲತೀರ" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಗೋಕರ್ಣ</h3>
+              <p>ಶಾಂತ ಕಡಲತೀರಗಳು, ದೇವಾಲಯಗಳು ಮತ್ತು ಸಮುದ್ರ ತೀರದ ಸೂರ್ಯಾಸ್ತಗಳು.</p>
+              <div class="card-meta">
+                <strong>₹6,999</strong>
+                <button class="btn-small book-trigger" data-package="ಗೋಕರ್ಣ ಕಡಲತೀರ ಪ್ರವಾಸ" data-price="₹6,999">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card reveal">
+            <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=900&q=85" alt="ಉಡುಪಿ ಶ್ರೀಕೃಷ್ಣ ಮಠ" loading="lazy">
+            <div class="card-body">
+              <span class="rating">★★★★★</span>
+              <h3>ಉಡುಪಿ</h3>
+              <p>ಕೃಷ್ಣ ಮಠ, ಕಡಲತೀರ, ಕರಾವಳಿ ಆಹಾರ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿ.</p>
+              <div class="card-meta">
+                <strong>₹5,999</strong>
+                <button class="btn-small book-trigger" data-package="ಉಡುಪಿ ರಾಜವೈಭವ ಪ್ರವಾಸ" data-price="₹5,999">ಬುಕ್</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ಪ್ರವಾಸ ಪ್ಯಾಕೇಜುಗಳು</p>
+          <h2>ನಿಮ್ಮ ಶೈಲಿಗೆ ಹೊಂದುವ ಆಯ್ದ ಯೋಜನೆಗಳು</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <span class="package-tag">ಕುಟುಂಬ</span>
+            <h3>Family Tour</h3>
+            <p class="price">₹7,999</p>
+            <ul>
+              <li>ಹೋಟೆಲ್</li>
+              <li>ಆಹಾರ</li>
+              <li>ಮಾರ್ಗದರ್ಶಕ</li>
+              <li>ಸಾರಿಗೆ</li>
+            </ul>
+            <button class="btn btn-primary book-trigger" data-package="Family Tour" data-price="₹7,999" data-ripple>Book Now</button>
+          </article>
+
+          <article class="pricing-card featured reveal">
+            <span class="package-tag">ಜನಪ್ರಿಯ</span>
+            <h3>Honeymoon Tour</h3>
+            <p class="price">₹12,999</p>
+            <ul>
+              <li>ಪ್ರೀಮಿಯಂ ರಿಸಾರ್ಟ್</li>
+              <li>ಕ್ಯಾಂಡಲ್ ಲೈಟ್ ಡಿನ್ನರ್</li>
+              <li>ಖಾಸಗಿ ವಾಹನ</li>
+              <li>ಫೋಟೋ ಸ್ಪಾಟ್ ಯೋಜನೆ</li>
+            </ul>
+            <button class="btn btn-accent book-trigger" data-package="Honeymoon Tour" data-price="₹12,999" data-ripple>Book Now</button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <span class="package-tag">ಸಾಹಸ</span>
+            <h3>Adventure Tour</h3>
+            <p class="price">₹9,999</p>
+            <ul>
+              <li>ಟ್ರೆಕ್ಕಿಂಗ್</li>
+              <li>ಸುರಕ್ಷತಾ ಸಾಧನಗಳು</li>
+              <li>ಅನುಭವಿ ನಾಯಕ</li>
+              <li>ಕ್ಯಾಂಪ್ ಊಟ</li>
+            </ul>
+            <button class="btn btn-primary book-trigger" data-package="Adventure Tour" data-price="₹9,999" data-ripple>Book Now</button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <span class="package-tag">ದೇವಾಲಯ</span>
+            <h3>Temple Tour</h3>
+            <p class="price">₹5,499</p>
+            <ul>
+              <li>ದರ್ಶನ ಯೋಜನೆ</li>
+              <li>ಸೌಕರ್ಯಯುತ ವಾಹನ</li>
+              <li>ಸ್ಥಳೀಯ ಸಹಾಯ</li>
+              <li>ಸ್ವಚ್ಛ ವಸತಿ</li>
+            </ul>
+            <button class="btn btn-primary book-trigger" data-package="Temple Tour" data-price="₹5,499" data-ripple>Book Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ಏಕೆ ನಾವು?</p>
+          <h2>ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಆರಾಮ, ಭರವಸೆ ಮತ್ತು ಶ್ರೇಷ್ಠತೆ</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-icon">✓</span>
+            <h3>ಸುರಕ್ಷಿತ ಪ್ರಯಾಣ</h3>
+            <p>ಪರಿಶೀಲಿತ ಚಾಲಕರು, ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳು ಮತ್ತು ನಿರಂತರ ಟ್ರಿಪ್ ಮಾನಿಟರಿಂಗ್.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">✦</span>
+            <h3>ಅನುಭವಿ ಮಾರ್ಗದರ್ಶಕರು</h3>
+            <p>ಸ್ಥಳೀಯ ಇತಿಹಾಸ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಗುಪ್ತ ತಾಣಗಳನ್ನು ತಿಳಿದ ತಂಡ.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">₹</span>
+            <h3>ಉತ್ತಮ ಬೆಲೆ</h3>
+            <p>ಅಡಗಿದ ಶುಲ್ಕವಿಲ್ಲದ ಸ್ಪಷ್ಟ ಪ್ಯಾಕೇಜುಗಳು ಮತ್ತು ಮೌಲ್ಯಪೂರ್ಣ ಆಯ್ಕೆಗಳು.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">24</span>
+            <h3>24x7 ಸಹಾಯ</h3>
+            <p>ಪ್ರಯಾಣದ ಮೊದಲು, ಮಧ್ಯೆ ಮತ್ತು ನಂತರ ಕೂಡ ತ್ವರಿತ ಬೆಂಬಲ.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">⌁</span>
+            <h3>ಆರಾಮದಾಯಕ ವಾಹನಗಳು</h3>
+            <p>ಸ್ವಚ್ಛ, ವಿಶಾಲ ಮತ್ತು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಲಾದ ವಾಹನಗಳು.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">↗</span>
+            <h3>ವೇಗವಾದ ಬುಕ್ಕಿಂಗ್</h3>
+            <p>ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಪ್ಯಾಕೇಜ್ ದೃಢೀಕರಣ ಮತ್ತು ಪ್ರಯಾಣ ಯೋಜನೆ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offer-band">
+      <div class="container offer-wrap reveal">
+        <div>
+          <p class="eyebrow">ಮಿತಾವಧಿ ಆಫರ್</p>
+          <h2>ದಸರಾ ಮತ್ತು ದೀಪಾವಳಿ ವಿಶೇಷ ಪ್ಯಾಕೇಜುಗಳಿಗೆ 20% ರಿಯಾಯಿತಿ</h2>
+        </div>
+        <div class="countdown" aria-label="ಆಫರ್ ಸಮಯ">
+          <span><strong id="daysLeft">12</strong>ದಿನ</span>
+          <span><strong>08</strong>ಗಂಟೆ</span>
+          <span><strong>45</strong>ನಿಮಿಷ</span>
+        </div>
+        <a class="btn btn-accent" href="#contact" data-ripple>ಆಫರ್ ಪಡೆಯಿರಿ</a>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ಗ್ಯಾಲರಿ</p>
+          <h2>ಕರ್ನಾಟಕದ ಚಿತ್ರಮಯ ಕ್ಷಣಗಳು</h2>
+        </div>
+        <div class="filter-bar reveal" aria-label="ಗ್ಯಾಲರಿ ಫಿಲ್ಟರ್">
+          <button class="filter-btn active" data-filter="all">ಎಲ್ಲಾ</button>
+          <button class="filter-btn" data-filter="nature">ಪ್ರಕೃತಿ</button>
+          <button class="filter-btn" data-filter="heritage">ಪರಂಪರೆ</button>
+          <button class="filter-btn" data-filter="coast">ಕರಾವಳಿ</button>
+        </div>
+        <div class="masonry-gallery">
+          <figure class="gallery-item tall reveal" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1600112356915-089abb8fc71a?auto=format&fit=crop&w=900&q=85" alt="ಜೋಗ ಜಲಪಾತ" loading="lazy">
+            <figcaption>ಜೋಗ ಜಲಪಾತ</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=85" alt="ಬಂಡೀಪುರ ಕಾಡು" loading="lazy">
+            <figcaption>ಬಂಡೀಪುರ</figcaption>
+          </figure>
+          <figure class="gallery-item wide reveal" data-category="coast">
+            <img src="https://images.unsplash.com/photo-1560179406-1c6c60e0dc76?auto=format&fit=crop&w=1000&q=85" alt="ಗೋಕರ್ಣ ಕಡಲತೀರ" loading="lazy">
+            <figcaption>ಗೋಕರ್ಣ</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1626014303757-6366ef55c4ab?auto=format&fit=crop&w=900&q=85" alt="ಮೈಸೂರು ಅರಮನೆ" loading="lazy">
+            <figcaption>ಮೈಸೂರು ಅರಮನೆ</figcaption>
+          </figure>
+          <figure class="gallery-item tall reveal" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=900&q=85" alt="ಹಂಪಿ" loading="lazy">
+            <figcaption>ಹಂಪಿ</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="heritage">
+            <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=900&q=85" alt="ಬಾದಾಮಿ ಗುಹೆಗಳು" loading="lazy">
+            <figcaption>ಬಾದಾಮಿ</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=900&q=85" alt="ಚಿಕ್ಕಮಗಳೂರು ಹಸಿರು ಬೆಟ್ಟಗಳು" loading="lazy">
+            <figcaption>ಚಿಕ್ಕಮಗಳೂರು</figcaption>
+          </figure>
+          <figure class="gallery-item wide reveal" data-category="coast">
+            <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1000&q=85" alt="ಉಡುಪಿ ಕರಾವಳಿ" loading="lazy">
+            <figcaption>ಉಡುಪಿ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container review-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">ಗ್ರಾಹಕರ ಅಭಿಪ್ರಾಯ</p>
+          <h2>ಪ್ರಯಾಣ ಮುಗಿದರೂ ನೆನಪುಗಳು ಮುಂದುವರಿಯುತ್ತವೆ</h2>
+          <p>ಪ್ರತಿ ಗ್ರಾಹಕರಿಗೂ ಕಾಳಜಿ, ಸಮಯಪಾಲನೆ ಮತ್ತು ಆತ್ಮೀಯ ಅನುಭವ ನೀಡುವುದು ನಮ್ಮ ಮೊದಲ ಆದ್ಯತೆ.</p>
+          <div class="slider-controls">
+            <button class="icon-button" id="prevReview" aria-label="ಹಿಂದಿನ ಅಭಿಪ್ರಾಯ">‹</button>
+            <button class="icon-button" id="nextReview" aria-label="ಮುಂದಿನ ಅಭಿಪ್ರಾಯ">›</button>
+          </div>
+        </div>
+        <div class="testimonial-slider reveal" id="testimonialSlider">
+          <article class="testimonial active">
+            <span class="rating">★★★★★</span>
+            <p>“ನಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಅತ್ಯುತ್ತಮ ಪ್ರವಾಸ ಅನುಭವ ನೀಡಿದ ತಂಡಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ಮೈಸೂರು ಮತ್ತು ಕೊಡಗು ಪ್ಯಾಕೇಜ್ ಅಚ್ಚುಕಟ್ಟಾಗಿ ಯೋಜಿಸಲಾಗಿತ್ತು.”</p>
+            <strong>ಪ್ರಿಯಾ ಹೆಗಡೆ</strong>
+            <small>ಬೆಂಗಳೂರು</small>
+          </article>
+          <article class="testimonial">
+            <span class="rating">★★★★★</span>
+            <p>“ಹನಿಮೂನ್ ಪ್ರವಾಸ ತುಂಬಾ ಸುಂದರವಾಗಿತ್ತು. ರಿಸಾರ್ಟ್, ವಾಹನ, ಮಾರ್ಗದರ್ಶಕ ಎಲ್ಲವೂ ಪ್ರೀಮಿಯಂ ಮಟ್ಟದಲ್ಲಿತ್ತು.”</p>
+            <strong>ಅನಿರುದ್ಧ್ ಮತ್ತು ಕಾವ್ಯ</strong>
+            <small>ಮಂಗಳೂರು</small>
+          </article>
+          <article class="testimonial">
+            <span class="rating">★★★★★</span>
+            <p>“ಹಂಪಿ ಪ್ರವಾಸದಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಸ್ಥಳದ ಇತಿಹಾಸವನ್ನು ಚೆನ್ನಾಗಿ ವಿವರಿಸಿದರು. ಸಮಯಪಾಲನೆ ಮತ್ತು ಸೇವೆ ಅದ್ಭುತ.”</p>
+            <strong>ಸುರೇಶ್ ಗೌಡ</strong>
+            <small>ಮೈಸೂರು</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ಪ್ರಯಾಣ ವಿಧಾನ</p>
+          <h2>ಸರಳ, ವೇಗವಾದ ಮತ್ತು ಆರಾಮದಾಯಕ ಬುಕ್ಕಿಂಗ್</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step reveal">
+            <span>1</span>
+            <h3>ಪ್ಯಾಕೇಜ್ ಆಯ್ಕೆ</h3>
+            <p>ನಿಮ್ಮ ಇಷ್ಟದ ತಾಣ ಮತ್ತು ಪ್ರವಾಸ ಶೈಲಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</p>
+          </div>
+          <div class="timeline-step reveal">
+            <span>2</span>
+            <h3>ಬುಕ್ಕಿಂಗ್</h3>
+            <p>ದಿನಾಂಕ, ಪ್ರಯಾಣಿಕರು ಮತ್ತು ಸೌಲಭ್ಯಗಳನ್ನು ದೃಢೀಕರಿಸಿ.</p>
+          </div>
+          <div class="timeline-step reveal">
+            <span>3</span>
+            <h3>ಪ್ರಯಾಣ</h3>
+            <p>ನಮ್ಮ ತಂಡದೊಂದಿಗೆ ಆರಾಮವಾಗಿ ಪ್ರಯಾಣ ಆರಂಭಿಸಿ.</p>
+          </div>
+          <div class="timeline-step reveal">
+            <span>4</span>
+            <h3>ಸಂತೋಷದ ನೆನಪುಗಳು</h3>
+            <p>ಸುಂದರ ಕ್ಷಣಗಳನ್ನು ನಿಮ್ಮ ಜೀವನದ ನೆನಪಾಗಿ ಉಳಿಸಿಕೊಳ್ಳಿ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blog-events">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ಹೊಸ ಅನುಭವಗಳು</p>
+          <h2>ಬ್ಲಾಗ್, ಉತ್ಸವ ಪ್ಯಾಕೇಜುಗಳು ಮತ್ತು ಪ್ರವಾಸ ಸಲಹೆಗಳು</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=800&q=85" alt="ದಸರಾ ಬೆಳಕು" loading="lazy">
+            <span>ಉತ್ಸವ</span>
+            <h3>ಮೈಸೂರು ದಸರಾ ರಾಜಮರ್ಯಾದೆ ಪ್ಯಾಕೇಜ್</h3>
+            <p>ಬೆಳಕು, ಜಂಬೂ ಸವಾರಿ ಮತ್ತು ಅರಮನೆ ವೈಭವವನ್ನು ಸಮೀಪದಿಂದ ಅನುಭವಿಸಿ.</p>
+          </article>
+          <article class="feature-card reveal">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85" alt="ಮಲೆನಾಡು ಪ್ರವಾಸ ಸಲಹೆಗಳು" loading="lazy">
+            <span>ಸಲಹೆ</span>
+            <h3>ಮಳೆಗಾಲದ ಮಲೆನಾಡು ಪ್ರವಾಸಕ್ಕೆ ತಯಾರಿ</h3>
+            <p>ಉಡುಪು, ಸುರಕ್ಷತೆ ಮತ್ತು ಉತ್ತಮ ಋತುವಿನ ಆಯ್ಕೆ ಕುರಿತು ಉಪಯುಕ್ತ ಮಾರ್ಗದರ್ಶನ.</p>
+          </article>
+          <article class="feature-card reveal">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=85" alt="ಪಾಲುದಾರ ಹೋಟೆಲ್" loading="lazy">
+            <span>ಹೋಟೆಲ್</span>
+            <h3>ಆಯ್ದ ಪಾಲುದಾರ ರಿಸಾರ್ಟ್ ಅನುಭವಗಳು</h3>
+            <p>ಕುಟುಂಬ, ಜೋಡಿ ಮತ್ತು ತಂಡ ಪ್ರವಾಸಗಳಿಗೆ ಗುಣಮಟ್ಟದ ವಸತಿ ವ್ಯವಸ್ಥೆ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container split-layout faq-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು</h2>
+          <p>ಬುಕ್ಕಿಂಗ್ ಮೊದಲು ತಿಳಿಯಬೇಕಾದ ಪ್ರಮುಖ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.</p>
+        </div>
+        <div class="faq-list reveal">
+          <article class="faq-item active">
+            <button aria-expanded="true">ಪ್ಯಾಕೇಜ್ ಬೆಲೆಯಲ್ಲಿ ಏನು ಸೇರಿದೆ?</button>
+            <div class="faq-content">
+              <p>ಪ್ಯಾಕೇಜ್ ಪ್ರಕಾರ ಹೋಟೆಲ್, ಆಹಾರ, ಮಾರ್ಗದರ್ಶಕ, ಸಾರಿಗೆ ಮತ್ತು ಪ್ರವೇಶ ಸಹಾಯ ಸೇರಿರುತ್ತದೆ.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button aria-expanded="false">ನಾನು ಪ್ಯಾಕೇಜ್ ಕಸ್ಟಮೈಸ್ ಮಾಡಬಹುದೇ?</button>
+            <div class="faq-content">
+              <p>ಹೌದು. ದಿನಾಂಕ, ತಾಣಗಳು, ಹೋಟೆಲ್ ವರ್ಗ ಮತ್ತು ವಾಹನವನ್ನು ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಯಿಸಬಹುದು.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button aria-expanded="false">ಪಾವತಿ ಸುರಕ್ಷಿತವೇ?</button>
+            <div class="faq-content">
+              <p>ಹೌದು. ನಾವು ಸುರಕ್ಷಿತ ಪಾವತಿ ವಿಧಾನಗಳು ಮತ್ತು ಪಾರದರ್ಶಕ ದೃಢೀಕರಣ ರಸೀದಿ ನೀಡುತ್ತೇವೆ.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button aria-expanded="false">ಕೊನೆಯ ಕ್ಷಣದ ಬುಕ್ಕಿಂಗ್ ಲಭ್ಯವಿದೆಯೇ?</button>
+            <div class="faq-content">
+              <p>ವಾಹನ ಮತ್ತು ಹೋಟೆಲ್ ಲಭ್ಯತೆಯ ಆಧಾರದ ಮೇಲೆ ತ್ವರಿತ ಬುಕ್ಕಿಂಗ್ ವ್ಯವಸ್ಥೆ ಮಾಡುತ್ತೇವೆ.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="section-copy reveal">
+          <p class="eyebrow">ಸಂಪರ್ಕ</p>
+          <h2>ನಿಮ್ಮ ಮುಂದಿನ ಪ್ರವಾಸವನ್ನು ಇಂದೇ ರೂಪಿಸೋಣ</h2>
+          <p>ನಿಮ್ಮ ಆಸಕ್ತಿ, ಬಜೆಟ್ ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ತಿಳಿಸಿ. ನಮ್ಮ ಪ್ರವಾಸ ತಜ್ಞರು ಸೂಕ್ತ ಯೋಜನೆಯನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ.</p>
+          <div class="contact-details">
+            <p><strong>ಫೋನ್:</strong> +91 98765 43210</p>
+            <p><strong>ಇಮೇಲ್:</strong> hello@karnatakatravels.in</p>
+            <p><strong>ವಿಳಾಸ:</strong> ಎಂ.ಜಿ. ರಸ್ತೆ, ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label>
+            <span>ಹೆಸರು</span>
+            <input type="text" name="name" minlength="2" required>
+          </label>
+          <label>
+            <span>ಮೊಬೈಲ್</span>
+            <input type="tel" name="phone" pattern="[0-9]{10}" required>
+          </label>
+          <label>
+            <span>ಇಮೇಲ್</span>
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            <span>ಸಂದೇಶ</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit" data-ripple>ಸಂದೇಶ ಕಳುಹಿಸಿ</button>
+        </form>
+
+        <div class="map-card reveal" aria-label="ನಕ್ಷೆ ಸ್ಥಳ">
+          <div>
+            <strong>Google Map</strong>
+            <span>ಬೆಂಗಳೂರು ಕಚೇರಿ ಸ್ಥಳ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-label="ಸುದ್ದಿಪತ್ರ">
+      <div class="container newsletter-wrap reveal">
+        <div>
+          <p class="eyebrow">ಪ್ರವಾಸ ಆಫರ್‌ಗಳು</p>
+          <h2>ಹೊಸ ಪ್ಯಾಕೇಜುಗಳು ಮತ್ತು ರಿಯಾಯಿತಿಗಳನ್ನು ಮೊದಲು ಪಡೆಯಿರಿ</h2>
+        </div>
+        <form id="newsletterForm">
+          <input type="email" placeholder="ನಿಮ್ಮ ಇಮೇಲ್" aria-label="ಇಮೇಲ್" required>
+          <button class="btn btn-accent" type="submit" data-ripple>ಚಂದಾದಾರರಾಗಿ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">ಕ</span>
+          <span>
+            <strong>ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್</strong>
+            <small>ನಿಮ್ಮ ಕನಸಿನ ಪ್ರವಾಸ ಸಂಗಾತಿ</small>
+          </span>
+        </a>
+        <p>ಕರ್ನಾಟಕದ ಸೌಂದರ್ಯ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಆತ್ಮೀಯತೆಯನ್ನು ಪ್ರೀಮಿಯಂ ಸೇವೆಯೊಂದಿಗೆ ನಿಮ್ಮ ಬಳಿಗೆ ತರುವ ಪ್ರವಾಸ ಸಂಸ್ಥೆ.</p>
+      </div>
+      <div>
+        <h3>ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು</h3>
+        <a href="#about">ನಮ್ಮ ಬಗ್ಗೆ</a>
+        <a href="#packages">ಪ್ಯಾಕೇಜುಗಳು</a>
+        <a href="#gallery">ಗ್ಯಾಲರಿ</a>
+        <a href="#contact">ಸಂಪರ್ಕ</a>
+      </div>
+      <div>
+        <h3>ಜನಪ್ರಿಯ ಪ್ರವಾಸಗಳು</h3>
+        <a href="#destinations">ಮೈಸೂರು</a>
+        <a href="#destinations">ಕೊಡಗು</a>
+        <a href="#destinations">ಹಂಪಿ</a>
+        <a href="#destinations">ಗೋಕರ್ಣ</a>
+      </div>
+      <div>
+        <h3>ಸಂಪರ್ಕ ವಿವರಗಳು</h3>
+        <p>hello@karnatakatravels.in</p>
+        <p>+91 98765 43210</p>
+        <div class="social-links" aria-label="ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳು">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ಕರ್ನಾಟಕ ಟ್ರಾವೆಲ್ಸ್. ಎಲ್ಲಾ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</p>
+    </div>
+  </footer>
+
+  <button class="back-top icon-button" id="backTop" aria-label="ಮೇಲಕ್ಕೆ ಹೋಗಿ">↑</button>
+  <a class="floating-action whatsapp" href="https://wa.me/919876543210" aria-label="WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ">WA</a>
+  <a class="floating-action call" href="tel:+919876543210" aria-label="ಕರೆ ಮಾಡಿ">☎</a>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close icon-button" id="modalClose" aria-label="ಮುಚ್ಚಿ">×</button>
+      <p class="eyebrow">ಬುಕ್ಕಿಂಗ್ ವಿನಂತಿ</p>
+      <h2 id="modalTitle">ಪ್ರವಾಸ ಬುಕ್ ಮಾಡಿ</h2>
+      <p id="modalPackage">ಪ್ಯಾಕೇಜ್ ವಿವರ</p>
+      <form id="bookingForm">
+        <label>
+          <span>ಹೆಸರು</span>
+          <input type="text" name="bookingName" required>
+        </label>
+        <label>
+          <span>ಮೊಬೈಲ್</span>
+          <input type="tel" name="bookingPhone" pattern="[0-9]{10}" required>
+        </label>
+        <label>
+          <span>ಪ್ರಯಾಣ ದಿನಾಂಕ</span>
+          <input type="date" name="bookingDate" required>
+        </label>
+        <button class="btn btn-primary full" type="submit" data-ripple>ವಿನಂತಿ ಕಳುಹಿಸಿ</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
